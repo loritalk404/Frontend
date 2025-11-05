@@ -1,0 +1,21 @@
+<div class="chat-container">
+  <div class="messages-container">
+    <div *ngFor="let message of messages" 
+         [ngClass]="{'message': true, 'user-message': message.isUser, 'ai-message': !message.isUser}">
+      <div class="message-content">{{ message.content }}</div>
+      <div class="message-timestamp">{{ message.timestamp | date:'short' }}</div>
+    </div>
+  </div>
+
+  <div class="input-container">
+    <input type="text" 
+           [(ngModel)]="userInput" 
+           (keyup.enter)="sendMessage()"
+           placeholder="Escribe tu mensaje aquí..."
+           [disabled]="isLoading">
+    <button (click)="sendMessage()" 
+            [disabled]="isLoading || !userInput.trim()">
+      {{ isLoading ? 'Enviando...' : 'Enviar' }}
+    </button>
+  </div>
+</div>

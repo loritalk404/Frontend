@@ -1,0 +1,117 @@
+<div class="min-h-screen bg-gray-50">
+    <!-- Hero / Introducción -->
+    <section class="relative bg-gradient-to-r from-red-500 to-pink-500 text-white py-16">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">LoriTalk</h1>
+            <p class="text-lg md:text-xl max-w-3xl">LoriTalk es la red social pensada para la comunidad de Lorica: compartir historias, eventos, lugares y conectar con gente afín. Aquí combinamos lo social con una experiencia visual tipo historieta y un espacio de citas basado en intereses y lugares.</p>
+            <div class="mt-6">
+                <a routerLink="/inicio" class="inline-block bg-white text-red-600 px-6 py-2 rounded-full font-semibold mr-3">Conocer más</a>
+                <a routerLink="/perfil" class="inline-block border-2 border-white text-white px-6 py-2 rounded-full">Mi Perfil</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Qué es y visión -->
+    <section class="py-12">
+        <div class="container mx-auto px-4">
+            <h2 class="text-2xl font-bold mb-4">1. Visión General del Proyecto</h2>
+            <div class="bg-white rounded-lg shadow p-6">
+                <p class="mb-2"><strong>Nombre del Proyecto:</strong> LoriTalk</p>
+                <p class="mb-2"><strong>Objetivo principal:</strong> Mantener a las personas de una comunidad comunicadas a través de publicaciones de datos, fotos, videos, comentarios, conversaciones, espacio de citas, interacciones y geolocalización.</p>
+                <p class="mb-2"><strong>Público objetivo:</strong> Público general.</p>
+                <p class="mb-0"><strong>Inspiraciones:</strong> Facebook (interacción social y contenido) + Tinder (funcionalidad de citas).</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Requerimientos funcionales resumidos -->
+    <section class="py-8 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-2xl font-bold mb-4">2. Requerimientos Funcionales</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-white rounded-lg shadow p-6">
+                    <h3 class="font-semibold mb-3">Tipos de publicaciones</h3>
+                    <ul class="list-disc list-inside text-gray-700">
+                        <li>Texto</li>
+                        <li>Imágenes</li>
+                        <li>Videos</li>
+                        <li>Encuestas</li>
+                        <li>Estados de ánimo y situación sentimental</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-lg shadow p-6">
+                    <h3 class="font-semibold mb-3">Perfil de usuario</h3>
+                    <p class="text-gray-700">Foto de perfil, biografía, lista de intereses. Estética tipo historieta con plantillas que el usuario pueda elegir.</p>
+                </div>
+
+                <div class="bg-white rounded-lg shadow p-6">
+                    <h3 class="font-semibold mb-3">Interacciones sociales</h3>
+                    <p class="text-gray-700">Me gusta, comentar, compartir, seguir, mensajes privados.</p>
+                </div>
+
+                <div class="bg-white rounded-lg shadow p-6">
+                    <h3 class="font-semibold mb-3">Zona de citas (Match por lugares)</h3>
+                    <p class="text-gray-700">Usuarios seleccionan lugares que les gustan; el algoritmo sugiere perfiles con intereses en común en esos sitios. Match -> chat privado. Opcional: "primera cita virtual" (sala con preguntas rompehielos).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roles y diseño -->
+    <section class="py-8">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-white rounded-lg shadow p-6">
+                    <h3 class="font-semibold mb-3">3. Roles de Usuario</h3>
+                    <ul class="list-disc list-inside text-gray-700">
+                        <li><strong>Usuarios registrados:</strong> Crear perfil historieta, publicar, interactuar, acceder a citas y foros.</li>
+                        <li><strong>Moderadores:</strong> Revisar contenido denunciado, gestionar confesiones y foros.</li>
+                        <li><strong>Administrador:</strong> Control total, gestión de usuarios, categorías y métricas.</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-lg shadow p-6">
+                    <h3 class="font-semibold mb-3">4. Diseño y Estética</h3>
+                    <p class="text-gray-700">Estética tipo cómic/historieta, burbujas de diálogo y marcos tipo viñeta. Paleta cálida, interfaz responsive (móvil, tablet, desktop). Navegación clara: Inicio, Mi perfil, Zona de citas, Confesiones, Eventos, Foros, Notificaciones y Mensajes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Privacidad, módulos y desarrolladores -->
+    <section class="py-8 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h3 class="font-semibold mb-3">5. Privacidad y Seguridad</h3>
+            <div class="bg-white rounded-lg shadow p-6 mb-6">
+                <p class="text-gray-700">El usuario decide visibilidad del contenido. Confesiones anónimas sin relación visible al perfil. Moderación automatizada y humana, reporte de contenido. Opcional control parental y verificación de cuentas.</p>
+            </div>
+
+            <h3 class="font-semibold mb-3">6. Módulos principales</h3>
+            <div class="bg-white rounded-lg shadow p-6">
+                <ul class="list-disc list-inside text-gray-700">
+                    <li>Landingpage (información del proyecto y desarrolladores)</li>
+                    <li>Feed / Inicio</li>
+                    <li>Perfiles tipo historieta</li>
+                    <li>Zona de citas por lugares</li>
+                    <li>Confesiones anónimas</li>
+                    <li>Eventos y Foros</li>
+                </ul>
+            </div>
+
+            <div class="bg-white rounded-lg shadow p-6 mt-6">
+                <h4 class="font-semibold mb-2">Desarrolladores</h4>
+                <ul class="text-gray-700">
+                    <li>Jheison Morelos – Ingeniero en sistemas</li>
+                    <li>José Osorio – Ingeniero en software</li>
+                    <li>Luis Sierra – Coordinador general y diseñador conceptual</li>
+                </ul>
+            </div>
+
+            <div class="bg-white rounded-lg shadow p-6 mt-6">
+                <h4 class="font-semibold mb-2">Tecnologías propuestas</h4>
+                <p class="text-gray-700">Frontend: Angular + Tailwindcss. Backend: Spring Boot (Java + Maven). Node y gestor de paquetes para herramientas de desarrollo.</p>
+            </div>
+        </div>
+    </section>
+</div>

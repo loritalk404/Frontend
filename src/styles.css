@@ -1,1 +1,12 @@
-/* You can add global styles to this file, and also import other style files */
+/* Archivo: src/styles.css */
+/* stylelint-disable at-rule-no-unknown */
+/* The file below uses Tailwind's PostCSS directives. Keep these in place. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Estilo de Cómic Global */
+body {
+    background-color: #FFFBEB; /* Fondo muy claro y cálido */
+    font-family: 'Permanent Marker', cursive; /* Fuente tipo cómic */
+}
